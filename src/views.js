@@ -98,7 +98,9 @@ function who(L){
 }
 function fleet(sec){
   var L = MISSIONS.filter(function(m){ return keep(FS, m); }).sort(function(a, b){ return day(launch(a).date) - day(launch(b).date); });
-  var main = head('Flotte', 'Tous les satellites présentés sur ce site', '<p class="inst-sum">' + esc(T('Chaque satellite a sa fiche, sa vue 3D et ses données. Les filtres se combinent ; le nombre affiché est celui des satellites retenus.')) + '</p>') +
+  var main = head('Flotte', 'Tous les satellites présentés sur ce site', '<p class="inst-sum">' + esc(T('Chaque satellite a sa fiche, sa vue 3D et ses données. Les filtres se combinent ; le nombre affiché est celui des satellites retenus.')) + '</p>' +
+    /* la station habitée, sur le site Vols habités (même famille de sites) */
+    '<p class="inst-sum">' + esc(T('La Station spatiale internationale, son assemblage année par année et sa position du jour sont sur le site Vols habités :')) + ' <a href="https://rolgim.github.io/CrewedSpaceflight/#' + OBS_LANG + '-iss">' + esc(T('la Station spatiale internationale')) + '</a>.</p>') +
     '<div class="fl-filters">' + chips('f', FS, 'ag', 'Agence', allAgencies().map(function(a){ return [a, a]; })) + chips('f', FS, 'st', 'État', STATES) +
       chips('f', FS, 'body', 'Thème', themes().map(function(b){ return [b, b]; })) + '</div>' +
     '<p class="fl-count">' + esc(T('Satellites affichés')) + colon() + '<b>' + L.length + '</b> / ' + MISSIONS.length + '</p>';
