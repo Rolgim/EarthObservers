@@ -1,0 +1,894 @@
+{
+ "https://airs.jpl.nasa.gov/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://asf.alaska.edu/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://asterweb.jpl.nasa.gov/characteristics.asp": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://celestrak.org/NORAD/elements/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://celestrak.org/NORAD/elements/gp.php?CATNR=25994&FORMAT=TLE": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://celestrak.org/NORAD/elements/gp.php?CATNR=27424&FORMAT=TLE": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://celestrak.org/NORAD/elements/gp.php?CATNR=28376&FORMAT=TLE": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://celestrak.org/NORAD/elements/gp.php?CATNR=39574&FORMAT=TLE": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://celestrak.org/NORAD/elements/gp.php?CATNR=40059&FORMAT=TLE": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://celestrak.org/NORAD/elements/gp.php?CATNR=40376&FORMAT=TLE": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://celestrak.org/NORAD/elements/gp.php?CATNR=42969&FORMAT=TLE": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://celestrak.org/NORAD/elements/gp.php?CATNR=43013&FORMAT=TLE": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://celestrak.org/NORAD/elements/gp.php?CATNR=43613&FORMAT=TLE": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://celestrak.org/NORAD/elements/gp.php?CATNR=49260&FORMAT=TLE": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://celestrak.org/NORAD/elements/gp.php?CATNR=54754&FORMAT=TLE": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://celestrak.org/NORAD/elements/gp.php?CATNR=56174&FORMAT=TLE": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://celestrak.org/NORAD/elements/gp.php?CATNR=58928&FORMAT=TLE": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://celestrak.org/NORAD/elements/gp.php?CATNR=60133&FORMAT=TLE": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://celestrak.org/NORAD/elements/gp.php?CATNR=65053&FORMAT=TLE": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://celestrak.org/NORAD/elements/gp.php?NAME=GRACE-FO&FORMAT=TLE": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://celestrak.org/NORAD/elements/gp.php?NAME=SENTINEL-1&FORMAT=TLE": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://celestrak.org/NORAD/elements/gp.php?NAME=SENTINEL-2&FORMAT=TLE": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://celestrak.org/NORAD/elements/gp.php?NAME=SENTINEL-3&FORMAT=TLE": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://celestrak.org/NORAD/elements/gp.php?NAME=SENTINEL-6&FORMAT=TLE": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://celestrak.org/usage-policy.php": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "f80567aa4eddfda3b6fb555747d76e9572dd8b8a8e96e7333917e709a2bdfb80",
+  "hash_since": "2026-12-02"
+ },
+ "https://cmr.earthdata.nasa.gov/search/concepts/G4426922942-LPCLOUD.umm_json": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://cmr.earthdata.nasa.gov/search/granules.json?short_name=": {
+  "checked": "2026-12-02",
+  "code": 400
+ },
+ "https://cnes.fr/projets/swot": {
+  "checked": "2026-12-02",
+  "code": 400
+ },
+ "https://commons.wikimedia.org/wiki/File:Global_sea_surface_height_by_the_Surface_Water_and_Ocean_Topography_(SWOT)_mission_%E2%80%93_the_first_21-day_cycle_(SVS31265_-_swot_2023-10-30-A_0001).tiff": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "f5c46fe1ff0b40b5e5316745aa2ebade41c4aec1bc304913af18191ad7500884",
+  "hash_since": "2026-12-02"
+ },
+ "https://commons.wikimedia.org/wiki/File:ICESat-2_Sea_Ice_Thickness_2023_(SVS5100_-_sea_ice_thickness_2023_1570_print).jpg": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "f4a743f05248289aeb1174f2b0064ffb082998d8872d3fff3356a0174999d0dd",
+  "hash_since": "2026-12-02"
+ },
+ "https://commons.wikimedia.org/wiki/File:Nitrogen_dioxide_over_the_Netherlands_(TROPOMI,_2017-12-01).png": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://commons.wikimedia.org/wiki/File:Sea_Surface_Height_Anomaly_from_Sentinel-6_MF_(SVS31174).png": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "bb3c9639049eeb9b67365afe6c716bc50cf711c9a5992836f418efc7d7684369",
+  "hash_since": "2026-12-02"
+ },
+ "https://commons.wikimedia.org/wiki/File:Whole_world_-_land_and_oceans_12000.jpg": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "63c1d8ee27e21b499f9efb9fe53be139ed3f8a9081f305d37b76e20a61cbc8ac",
+  "hash_since": "2026-12-02"
+ },
+ "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "4bbc35684adadca229dc4000d97a10628ae3c664a16d04462fdf894514f608d9",
+  "hash_since": "2026-12-02"
+ },
+ "https://data.eumetsat.int/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://data.lpdaac.earthdatacloud.nasa.gov/lp-prod-public/HLSL30.020/HLS.L30.T12RWR.2026327T175257.v2.0/HLS.L30.T12RWR.2026327T175257.v2.0.jpg": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://dataspace.copernicus.eu/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://disc.gsfc.nasa.gov/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://earth-search.aws.element84.com/v1": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://earthexplorer.usgs.gov/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://en.wikipedia.org/wiki/Aura_": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://en.wikipedia.org/wiki/GOES-19": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://en.wikipedia.org/wiki/Global_Precipitation_Measurement": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://en.wikipedia.org/wiki/Intelsat_40e": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://en.wikipedia.org/wiki/NISAR_": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://en.wikipedia.org/wiki/NOAA-20": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://en.wikipedia.org/wiki/NOAA-21": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://en.wikipedia.org/wiki/Orbiting_Carbon_Observatory_2": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://en.wikipedia.org/wiki/Plankton,_Aerosol,_Cloud,_ocean_Ecosystem": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://en.wikipedia.org/wiki/Sentinel-6B": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://en.wikipedia.org/wiki/Sentinel-6_Michael_Freilich": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://en.wikipedia.org/wiki/Soil_Moisture_Active_Passive": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://en.wikipedia.org/wiki/Suomi_NPP": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://en.wikipedia.org/wiki/Tropospheric_Emissions:_Monitoring_of_Pollution": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://eyes.nasa.gov/apps/earth/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://fonts.google.com/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=GOES-East_ABI_GeoColor&CRS=EPSG%3A4326&STYLES=&BBOX=-81.3%2C-156.2%2C81.3%2C6.2&WIDTH=900&HEIGHT=900&FORMAT=image%2Fpng&TIME=2026-11-25T16%3A20%3A00Z": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=GRACE_Tellus_Liquid_Water_Equivalent_Thickness_Mascon_CRI&CRS=EPSG%3A4326&STYLES=&BBOX=-90%2C-180%2C90%2C180&WIDTH=1000&HEIGHT=500&FORMAT=image%2Fpng&TIME=2022-07-01": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=IMERG_Precipitation_Rate&CRS=EPSG%3A4326&STYLES=&BBOX=-90%2C-180%2C90%2C180&WIDTH=1000&HEIGHT=500&FORMAT=image%2Fpng&TIME=2026-11-24": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&CRS=EPSG%3A4326&STYLES=&BBOX=41%2C-5%2C51.5%2C10&WIDTH=1000&HEIGHT=700&FORMAT=image%2Fpng&TIME=2026-11-22": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&CRS=EPSG%3A4326&STYLES=&BBOX=45.8%2C6.3%2C46.4%2C7.0&WIDTH=324&HEIGHT=400&FORMAT=image%2Fpng&TIME=2026-10-12": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&CRS=EPSG%3A4326&STYLES=&BBOX=45.885%2C6.86%2C45.955%2C6.96&WIDTH=31&HEIGHT=31&FORMAT=image%2Fpng&TIME=2026-10-12": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=MODIS_Terra_CorrectedReflectance_TrueColor&CRS=EPSG%3A4326&STYLES=&BBOX=41%2C-5%2C51.5%2C10&WIDTH=1000&HEIGHT=700&FORMAT=image%2Fpng&TIME=2026-11-22": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=MODIS_Terra_CorrectedReflectance_TrueColor&CRS=EPSG%3A4326&STYLES=&BBOX=45.8%2C6.3%2C46.4%2C7.0&WIDTH=324&HEIGHT=400&FORMAT=image%2Fpng&TIME=2026-10-12": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=MODIS_Terra_CorrectedReflectance_TrueColor&CRS=EPSG%3A4326&STYLES=&BBOX=45.885%2C6.86%2C45.955%2C6.96&WIDTH=31&HEIGHT=31&FORMAT=image%2Fpng&TIME=2026-10-12": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=NISAR_L2_Geocoded_Polarimetric_Covariance&CRS=EPSG%3A4326&STYLES=&BBOX=-90%2C-180%2C90%2C180&WIDTH=1000&HEIGHT=500&FORMAT=image%2Fpng&TIME=2026-11-12": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=OCI_PACE_True_Color&CRS=EPSG%3A4326&STYLES=&BBOX=-90%2C-180%2C90%2C180&WIDTH=1000&HEIGHT=500&FORMAT=image%2Fpng&TIME=2026-11-09": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=OCO-2_Carbon_Dioxide_Total_Column_Average&CRS=EPSG%3A4326&STYLES=&BBOX=-90%2C-180%2C90%2C180&WIDTH=1000&HEIGHT=500&FORMAT=image%2Fpng&TIME=2026-07-13": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=OMI_Ozone_DOAS_Total_Column&CRS=EPSG%3A4326&STYLES=&BBOX=-90%2C-180%2C90%2C180&WIDTH=1000&HEIGHT=500&FORMAT=image%2Fpng&TIME=2026-11-21": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=SMAP_L3_Passive_Enhanced_Day_Soil_Moisture&CRS=EPSG%3A4326&STYLES=&BBOX=-90%2C-180%2C90%2C180&WIDTH=1000&HEIGHT=500&FORMAT=image%2Fpng&TIME=2026-11-20": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=TEMPO_L3_NO2_Vertical_Column_Troposphere&CRS=EPSG%3A4326&STYLES=&BBOX=14%2C-128%2C58%2C-58&WIDTH=1000&HEIGHT=629&FORMAT=image%2Fpng&TIME=2026-11-24T20%3A25%3A05Z": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&CRS=EPSG%3A4326&STYLES=&BBOX=41%2C-5%2C51.5%2C10&WIDTH=1000&HEIGHT=700&FORMAT=image%2Fpng&TIME=2026-11-25": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://github.com/Rolgim/EarthObservers": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://github.com/Rolgim/EarthObservers/blob/main/CREDITS.md": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://github.com/Rolgim/EarthObservers/blob/main/LICENSE": {
+  "checked": "2026-12-02",
+  "code": 503
+ },
+ "https://github.com/Rolgim/EarthObservers/blob/main/tools/data/catalog.py": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://github.com/Rolgim/SolarExplorers": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://github.com/Rolgim/SolarExplorers/blob/main/LICENSE": {
+  "checked": "2026-12-02",
+  "code": 503
+ },
+ "https://github.com/Rolgim/rolgim.github.io/blob/main/LICENSE": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "c302912529f22f8856800c8cafae4f8745967c7cec1be02f4e3c48a9e3bc7e2c",
+  "hash_since": "2026-12-02"
+ },
+ "https://github.com/Rolgim/rolgim.github.io/tree/main/socle": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://github.com/Sara-Managed-Projects/space-radar/blob/main/LICENSE": {
+  "checked": "2026-12-02",
+  "code": 503
+ },
+ "https://github.com/dequelabs/axe-core/blob/develop/LICENSE": {
+  "checked": "2026-12-02",
+  "code": 503
+ },
+ "https://github.com/donmccurdy/glTF-Transform/blob/main/LICENSE.md": {
+  "checked": "2026-12-02",
+  "code": 503
+ },
+ "https://github.com/microsoft/playwright/blob/main/LICENSE": {
+  "checked": "2026-12-02",
+  "code": 503
+ },
+ "https://github.com/mrdoob/three.js/blob/r128/LICENSE": {
+  "checked": "2026-12-02",
+  "code": 503
+ },
+ "https://github.com/numpy/numpy/blob/main/LICENSE.txt": {
+  "checked": "2026-12-02",
+  "code": 503
+ },
+ "https://github.com/psf/requests/blob/main/LICENSE": {
+  "checked": "2026-12-02",
+  "code": 503
+ },
+ "https://github.com/python-pillow/Pillow/blob/main/LICENSE": {
+  "checked": "2026-12-02",
+  "code": 503
+ },
+ "https://github.com/shashwatak/satellite-js": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://github.com/shashwatak/satellite-js/blob/develop/LICENSE.md": {
+  "checked": "2026-12-02",
+  "code": 503
+ },
+ "https://github.com/zeux/meshoptimizer/blob/master/LICENSE.md": {
+  "checked": "2026-12-02",
+  "code": 503
+ },
+ "https://gpm.nasa.gov/data/directory": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://gpm.nasa.gov/missions/GPM": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://gpm.nasa.gov/missions/GPM/core-observatory": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://icesat-2.gsfc.nasa.gov/science/specs": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://isdc.gfz-potsdam.de/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://ladsweb.modaps.eosdis.nasa.gov/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://misr.jpl.nasa.gov/mission/misr-instrument/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://models.spaceradar.ai/sentinel-1/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://models.spaceradar.ai/sentinel-2/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://models.spaceradar.ai/sentinel-3/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://nsidc.org/data/icesat-2": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://nsidc.org/data/smap": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2018-070A": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://oceancolor.gsfc.nasa.gov/": {
+  "checked": "2026-12-02",
+  "code": 403
+ },
+ "https://ocov2.jpl.nasa.gov/mission/quick-facts/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://ocov2.jpl.nasa.gov/observatory/instrument/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://openfontlicense.org/": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "66533e14831ad170cfff0c826b06f6ce967690f5963e1a048a24bd352a796469",
+  "hash_since": "2026-12-02"
+ },
+ "https://pace.gsfc.nasa.gov/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://pace.oceansciences.org/mission.htm": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://pace.oceansciences.org/oci.htm": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/6.3,45.8,7.0,46.4/647x800.png?collection=landsat-c2-l2&item=LC09_L2SP_196028_20260912_02_T1&assets=red&assets=green&assets=blue&color_formula=gamma+RGB+2.7%2C+saturation+1.5%2C+sigmoidal+RGB+15+0.55": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/6.3,45.8,7.0,46.4/647x800.png?collection=sentinel-1-rtc&item=S1D_IW_GRDH_1SDV_20261124T054313_20261124T054338_005605_00ABE1_rtc&assets=vv&assets=vh&tile_format=png&expression=0.03+%2B+log+%2810e-4+-+log+%280.05+%2F+%280.02+%2B+2+%2A+vv%29%29%29%3B0.05+%2B+exp+%280.25+%2A+%28log+%280.01+%2B+2+%2A+vv%29+%2B+log+%280.02+%2B+5+%2A+vh%29%29%29%3B1+-+log+%280.05+%2F+%280.045+-+0.9+%2A+vv%29%29&asset_as_band=True&rescale=0%2C.8000&rescale=0%2C1.000&rescale=0%2C1.000": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/6.3,45.8,7.0,46.4/647x800.png?collection=sentinel-2-l2a&item=S2A_MSIL2A_20261012T102911_R108_T32TLS_20261012T170607&assets=visual&asset_bidx=visual%7C1%2C2%2C3&nodata=0": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/6.86,45.885,6.96,45.955/258x259.png?collection=landsat-c2-l2&item=LC09_L2SP_196028_20260912_02_T1&assets=red&assets=green&assets=blue&color_formula=gamma+RGB+2.7%2C+saturation+1.5%2C+sigmoidal+RGB+15+0.55": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/6.86,45.885,6.96,45.955/774x777.png?collection=sentinel-1-rtc&item=S1D_IW_GRDH_1SDV_20261124T054248_20261124T054313_005605_00ABE1_rtc&assets=vv&assets=vh&tile_format=png&expression=0.03+%2B+log+%2810e-4+-+log+%280.05+%2F+%280.02+%2B+2+%2A+vv%29%29%29%3B0.05+%2B+exp+%280.25+%2A+%28log+%280.01+%2B+2+%2A+vv%29+%2B+log+%280.02+%2B+5+%2A+vh%29%29%29%3B1+-+log+%280.05+%2F+%280.045+-+0.9+%2A+vv%29%29&asset_as_band=True&rescale=0%2C.8000&rescale=0%2C1.000&rescale=0%2C1.000": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/6.86,45.885,6.96,45.955/774x777.png?collection=sentinel-2-l2a&item=S2A_MSIL2A_20261012T102911_R108_T31TGL_20261012T170607&assets=visual&asset_bidx=visual%7C1%2C2%2C3&nodata=0": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=sentinel-1-grd&item=S1C_IW_GRDH_1SDV_20261021T172255_20261021T172319_009986_013EAF&assets=vv&assets=vh&expression=vv%3Bvh%3Bvv%2Fvh&rescale=0%2C600&rescale=0%2C270&rescale=0%2C9&asset_as_band=True&tile_format=png": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=sentinel-2-l2a&item=S2B_MSIL2A_20261114T103209_R108_T32TLS_20261114T142743&assets=visual&asset_bidx=visual%7C1,2,3&nodata=0&format=png": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LC09_L2SP_196028_20260912_02_T1": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261021T172255_20261021T172319_009986_013EAF": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1D_IW_GRDH_1SDV_20261124T054313_20261124T054338_005605_00ABE1_rtc": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20261012T102911_R108_T32TLS_20261012T170607": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20261114T103209_R108_T32TLS_20261114T142743": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-3-olci-wfr-l2-netcdf/items/S3A_OL_2_WFR_20261123T103120_20261123T103420_0180_146_279_2340": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://planetarycomputer.microsoft.com/catalog": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://podaac.jpl.nasa.gov/": {
+  "checked": "2026-12-02",
+  "code": null
+ },
+ "https://raw.githubusercontent.com/Sara-Managed-Projects/space-radar/main/site/models/sentinel-1.glb": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://raw.githubusercontent.com/Sara-Managed-Projects/space-radar/main/site/models/sentinel-2.glb": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://raw.githubusercontent.com/Sara-Managed-Projects/space-radar/main/site/models/sentinel-3.glb": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://registry.opendata.aws/noaa-goes/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://rolgim.github.io/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://rolgim.github.io/#": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://science.nasa.gov/mission/aqua/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://science.nasa.gov/mission/aqua/about-aqua-spacecraft-and-instruments/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://science.nasa.gov/mission/aura/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://science.nasa.gov/mission/grace-fo/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://science.nasa.gov/mission/landsat-9/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://science.nasa.gov/mission/landsat/oli/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://science.nasa.gov/mission/landsat/tirs/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://science.nasa.gov/mission/nisar/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://science.nasa.gov/mission/nisar/mission-overview/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://science.nasa.gov/mission/pace/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://science.nasa.gov/mission/smap/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://science.nasa.gov/mission/tempo/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://search.earthdata.nasa.gov/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://sentinel3euwest.blob.core.windows.net/sentinel-3/OLCI/OL_2_WFR___/2026/11/23/S3A_OL_2_WFR____20261123T103120_20261123T103420_20261124T143412_0180_146_279_2340_MAR_O_NT_004.SEN3/browse.jpg?st=2026-11-24T17%3A34%3A59Z&se=2026-11-25T18%3A19%3A59Z&sp=rl&sv=2025-07-05&sr=c&skoid=9c8ff44a-6a2c-4dfb-b298-1c9212f64d9a&sktid=72f988bf-86f1-41af-91ab-2d7cd011db47&skt=2026-11-25T00%3A17%3A36Z&ske=2026-12-02T00%3A17%3A36Z&sks=b&skv=2025-07-05&sig=y%2BQxmel3tR98zyq3ZnRtx0ybynYTzDPEd7QG7PjPR5c%3D": {
+  "checked": "2026-12-02",
+  "code": 403
+ },
+ "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "9c3c04d374ffc94673289ef3a33b54f7f99dd98483b85e1443bd05fc0e55833b",
+  "hash_since": "2026-12-02"
+ },
+ "https://sentiwiki.copernicus.eu/web/s1-mission": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://sentiwiki.copernicus.eu/web/s2-mission": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://sentiwiki.copernicus.eu/web/s3-mission": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://sentiwiki.copernicus.eu/web/s3-olci-instrument": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://sentiwiki.copernicus.eu/web/s3-slstr-instrument": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://sentiwiki.copernicus.eu/web/s5p-mission": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://tempo.si.edu/overview.html": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://terra.nasa.gov/about": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://terra.nasa.gov/about/terra-instruments": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/2/2c/Nitrogen_dioxide_over_the_Netherlands_%28TROPOMI%2C_2017-12-01%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": {
+  "checked": "2026-12-02",
+  "code": 429
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/8/81/Sea_Surface_Height_Anomaly_from_Sentinel-6_MF_%28SVS31174%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": {
+  "checked": "2026-12-02",
+  "code": 429
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/8/8f/Whole_world_-_land_and_oceans_12000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": {
+  "checked": "2026-12-02",
+  "code": 429
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/d/d1/Global_sea_surface_height_by_the_Surface_Water_and_Ocean_Topography_%28SWOT%29_mission_%E2%80%93_the_first_21-day_cycle_%28SVS31265_-_swot_2023-10-30-A_0001%29.tiff?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": {
+  "checked": "2026-12-02",
+  "code": 429
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/f/ff/ICESat-2_Sea_Ice_Thickness_2023_%28SVS5100_-_sea_ice_thickness_2023_1570_print%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": {
+  "checked": "2026-12-02",
+  "code": 429
+ },
+ "https://worldview.earthdata.nasa.gov/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://worldview.earthdata.nasa.gov/?l=GOES-East_ABI_GeoColor&t=2026-11-25T16:20:00Z": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://worldview.earthdata.nasa.gov/?l=GRACE_Tellus_Liquid_Water_Equivalent_Thickness_Mascon_CRI&t=2022-07-01": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://worldview.earthdata.nasa.gov/?l=IMERG_Precipitation_Rate&t=2026-11-24": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://worldview.earthdata.nasa.gov/?l=MODIS_Aqua_CorrectedReflectance_TrueColor&t=2026-10-12": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://worldview.earthdata.nasa.gov/?l=MODIS_Aqua_CorrectedReflectance_TrueColor&t=2026-11-22": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://worldview.earthdata.nasa.gov/?l=MODIS_Terra_CorrectedReflectance_TrueColor&t=2026-10-12": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://worldview.earthdata.nasa.gov/?l=MODIS_Terra_CorrectedReflectance_TrueColor&t=2026-11-22": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://worldview.earthdata.nasa.gov/?l=NISAR_L2_Geocoded_Polarimetric_Covariance&t=2026-11-23": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://worldview.earthdata.nasa.gov/?l=OCI_PACE_True_Color&t=2026-11-09": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://worldview.earthdata.nasa.gov/?l=OCO-2_Carbon_Dioxide_Total_Column_Average&t=2026-07-28": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://worldview.earthdata.nasa.gov/?l=OMI_Ozone_DOAS_Total_Column&t=2026-11-21": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://worldview.earthdata.nasa.gov/?l=SMAP_L3_Passive_Enhanced_Day_Soil_Moisture&t=2026-11-22": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://worldview.earthdata.nasa.gov/?l=TEMPO_L3_NO2_Vertical_Column_Troposphere&t=2026-11-24T20:25:05Z": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://worldview.earthdata.nasa.gov/?l=VIIRS_NOAA21_CorrectedReflectance_TrueColor&t=2026-11-25": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.aviso.altimetry.fr/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.earthdata.nasa.gov/centers/asdc-daac": {
+  "checked": "2026-12-02",
+  "code": 403
+ },
+ "https://www.earthdata.nasa.gov/centers/lp-daac": {
+  "checked": "2026-12-02",
+  "code": 403
+ },
+ "https://www.earthdata.nasa.gov/engage/open-data-services-software-policies/data-use-guidance": {
+  "checked": "2026-12-02",
+  "code": 403
+ },
+ "https://www.earthdata.nasa.gov/learn/earth-observation-data-basics/data-processing-levels": {
+  "checked": "2026-12-02",
+  "code": 403
+ },
+ "https://www.eoportal.org/satellite-missions/aqua": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.eoportal.org/satellite-missions/aura": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.eoportal.org/satellite-missions/copernicus-sentinel-1": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.eoportal.org/satellite-missions/copernicus-sentinel-2": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.eoportal.org/satellite-missions/copernicus-sentinel-3": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.eoportal.org/satellite-missions/copernicus-sentinel-5p": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.eoportal.org/satellite-missions/goes-r": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.eoportal.org/satellite-missions/gpm": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.eoportal.org/satellite-missions/grace-fo": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.eoportal.org/satellite-missions/icesat-2": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.eoportal.org/satellite-missions/jpss": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.eoportal.org/satellite-missions/landsat-9": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.eoportal.org/satellite-missions/nisar": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.eoportal.org/satellite-missions/oco-2": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.eoportal.org/satellite-missions/sentinel-6": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.eoportal.org/satellite-missions/smap": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.eoportal.org/satellite-missions/suomi-npp": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.eoportal.org/satellite-missions/swot": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.eoportal.org/satellite-missions/tempo": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-1/Facts_and_figures": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-2/Facts_and_figures": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-3/Facts_and_figures": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-5P/Facts_and_figures": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-6": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.eumetsat.int/sentinel-6": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.gfz.de/en/section/global-geomonitoring-and-gravity-field/projects/grace-fo-gravity-recovery-and-climate-experiment-follow-on-mission": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.jpl.nasa.gov/missions/surface-water-and-ocean-topography-swot/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.nasa.gov/nasa-brand-center/images-and-media/": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "f609d1502b3625942e5e316dcad4acc9625a9e70640de14d51901b9de88098b0",
+  "hash_since": "2026-12-02"
+ },
+ "https://www.nesdis.noaa.gov/our-satellites/currently-flying/geostationary-satellites": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.nesdis.noaa.gov/our-satellites/currently-flying/goes-east-west/advanced-baseline-imager-abi": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.nesdis.noaa.gov/our-satellites/currently-flying/joint-polar-satellite-system": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.nesdis.noaa.gov/our-satellites/currently-flying/joint-polar-satellite-system/visible-infrared-imaging-radiometer-suite-viirs": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.tropomi.eu/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.usgs.gov/faqs/what-are-band-designations-landsat-satellites": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.usgs.gov/information-policies-and-instructions/acknowledging-or-crediting-usgs": {
+  "checked": "2026-12-02",
+  "code": null
+ },
+ "https://www.usgs.gov/landsat-missions/landsat-9": {
+  "checked": "2026-12-02",
+  "code": 200
+ }
+}
