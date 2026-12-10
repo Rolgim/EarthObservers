@@ -321,6 +321,7 @@ var EN_UI = {
   "Lancement d'un satellite de la série":"Launch of a satellite of the series",
   "Lancement des deux satellites":"Launch of both satellites",
   "Panne de l'instrument HSB":"Failure of the HSB instrument",
+  "Panne majeure d'AMSR-E":"Major AMSR-E failure",
   "Perte d'un satellite ou d'un instrument":"Loss of a satellite or an instrument",
   "Lancement de Sentinel-1A":"Launch of Sentinel-1A",
   "Lancement de Sentinel-1B":"Launch of Sentinel-1B",
