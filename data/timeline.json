@@ -1,0 +1,933 @@
+{
+ "version": 1,
+ "site": "EarthObservers",
+ "title": {
+  "fr": "Observateurs de la Terre",
+  "en": "Earth Observers"
+ },
+ "kind": {
+  "fr": "satellites d'observation de la Terre",
+  "en": "Earth observation satellites"
+ },
+ "url": "https://rolgim.github.io/EarthObservers/",
+ "mark": "#127A46",
+ "targets": {
+  "sun": {
+   "fr": "Soleil",
+   "en": "Sun"
+  },
+  "mercury": {
+   "fr": "Mercure",
+   "en": "Mercury"
+  },
+  "venus": {
+   "fr": "Vénus",
+   "en": "Venus"
+  },
+  "earth": {
+   "fr": "Terre",
+   "en": "Earth"
+  },
+  "moon": {
+   "fr": "Lune",
+   "en": "Moon"
+  },
+  "mars": {
+   "fr": "Mars",
+   "en": "Mars"
+  },
+  "jupiter": {
+   "fr": "Jupiter",
+   "en": "Jupiter"
+  },
+  "saturn": {
+   "fr": "Saturne",
+   "en": "Saturn"
+  },
+  "titan": {
+   "fr": "Titan",
+   "en": "Titan"
+  },
+  "universe": {
+   "fr": "Univers (astronomie)",
+   "en": "Universe (astronomy)"
+  },
+  "orbit": {
+   "fr": "Orbite terrestre (vols habités)",
+   "en": "Earth orbit (crewed flights)"
+  },
+  "space": {
+   "fr": "Accès à l'espace (lanceurs)",
+   "en": "Access to space (launchers)"
+  }
+ },
+ "agencies": {
+  "CNES": "CNES",
+  "CSA": {
+   "fr": "ASC (Canada)",
+   "en": "CSA (Canada)"
+  },
+  "DLR": "DLR",
+  "ESA": "ESA",
+  "EUMETSAT": "EUMETSAT",
+  "ISRO": "ISRO",
+  "JAXA": "JAXA",
+  "NASA": "NASA",
+  "NOAA": "NOAA",
+  "USGS": "USGS"
+ },
+ "items": [
+  {
+   "id": "terra",
+   "route": "terra",
+   "name": "Terra",
+   "short": "Terra",
+   "start": "1999-12-18",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "earth"
+   ],
+   "agencies": [
+    "NASA",
+    "CSA"
+   ],
+   "agency": {
+    "fr": "NASA, avec le Japon (METI, instrument ASTER) et le Canada (ASC, instrument MOPITT)",
+    "en": "NASA, with Japan (METI, ASTER instrument) and Canada (CSA, MOPITT instrument)"
+   },
+   "src": {
+    "t": "About Terra (Quick Facts, Terra Status)",
+    "p": "NASA",
+    "u": "https://terra.nasa.gov/about"
+   },
+   "events": [
+    {
+     "date": "2020-02",
+     "label": {
+      "fr": "Début de la dérive de l'orbite",
+      "en": "Start of the orbit drift"
+     },
+     "src": {
+      "t": "About Terra (Quick Facts, Terra Status)",
+      "p": "NASA",
+      "u": "https://terra.nasa.gov/about"
+     }
+    }
+   ]
+  },
+  {
+   "id": "aqua",
+   "route": "aqua",
+   "name": "Aqua",
+   "short": "Aqua",
+   "start": "2002-05-04",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "earth"
+   ],
+   "agencies": [
+    "NASA",
+    "JAXA"
+   ],
+   "agency": {
+    "fr": "NASA, avec le Japon (JAXA, instrument AMSR-E) et le Brésil (INPE, instrument HSB) ; plateforme TRW (Northrop Grumman)",
+    "en": "NASA, with Japan (JAXA, AMSR-E instrument) and Brazil (INPE, HSB instrument); TRW (Northrop Grumman) platform"
+   },
+   "src": {
+    "t": "About Aqua: spacecraft and instruments",
+    "p": "NASA",
+    "u": "https://science.nasa.gov/mission/aqua/about-aqua-spacecraft-and-instruments/"
+   },
+   "events": [
+    {
+     "date": "2003-02",
+     "label": {
+      "fr": "Panne de l'instrument HSB",
+      "en": "Failure of the HSB instrument"
+     },
+     "src": {
+      "fr": {
+       "t": "Aqua (page de mission)",
+       "p": "NASA",
+       "u": "https://science.nasa.gov/mission/aqua/"
+      },
+      "en": {
+       "t": "Aqua (mission page)",
+       "p": "NASA",
+       "u": "https://science.nasa.gov/mission/aqua/"
+      }
+     }
+    },
+    {
+     "date": "2011-10",
+     "label": {
+      "fr": "Panne majeure d'AMSR-E",
+      "en": "Major AMSR-E failure"
+     },
+     "src": {
+      "fr": {
+       "t": "Aqua (page de mission)",
+       "p": "NASA",
+       "u": "https://science.nasa.gov/mission/aqua/"
+      },
+      "en": {
+       "t": "Aqua (mission page)",
+       "p": "NASA",
+       "u": "https://science.nasa.gov/mission/aqua/"
+      }
+     }
+    },
+    {
+     "date": "2021-12",
+     "label": {
+      "fr": "Dernière correction d'orbite, début de la dérive",
+      "en": "Last orbit correction, start of the drift"
+     },
+     "src": {
+      "fr": {
+       "t": "Aqua (page de mission)",
+       "p": "NASA",
+       "u": "https://science.nasa.gov/mission/aqua/"
+      },
+      "en": {
+       "t": "Aqua (mission page)",
+       "p": "NASA",
+       "u": "https://science.nasa.gov/mission/aqua/"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "aura",
+   "route": "aura",
+   "name": "Aura",
+   "short": "Aura",
+   "start": "2004-07-15",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "earth"
+   ],
+   "agencies": [
+    "NASA"
+   ],
+   "agency": {
+    "fr": "NASA, avec les Pays-Bas et la Finlande (OMI) et le Royaume-Uni (HIRDLS)",
+    "en": "NASA, with the Netherlands and Finland (OMI) and the United Kingdom (HIRDLS)"
+   },
+   "src": {
+    "t": "Aura (satellite)",
+    "p": "Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Aura_(satellite)"
+   },
+   "events": [
+    {
+     "date": "2008",
+     "label": {
+      "fr": "Panne de HIRDLS",
+      "en": "HIRDLS failure"
+     },
+     "src": {
+      "t": "Aura (eoPortal)",
+      "p": "ESA eoPortal",
+      "u": "https://www.eoportal.org/satellite-missions/aura"
+     }
+    }
+   ]
+  },
+  {
+   "id": "jpss",
+   "route": "jpss",
+   "name": {
+    "fr": "JPSS : Suomi NPP, NOAA-20 et NOAA-21",
+    "en": "JPSS: Suomi NPP, NOAA-20 and NOAA-21"
+   },
+   "short": "JPSS",
+   "start": "2011-10-28",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "earth"
+   ],
+   "agencies": [
+    "NASA",
+    "NOAA"
+   ],
+   "agency": {
+    "fr": "NOAA (exploitation) et NASA (construction, lancement) ; satellites Ball Aerospace (Suomi NPP, NOAA-20) et Northrop Grumman (NOAA-21)",
+    "en": "NOAA (operations) and NASA (building, launch); Ball Aerospace (Suomi NPP, NOAA-20) and Northrop Grumman (NOAA-21) satellites"
+   },
+   "src": {
+    "t": "Suomi NPP",
+    "p": "Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Suomi_NPP"
+   },
+   "events": [
+    {
+     "date": "2017-11-18",
+     "label": {
+      "fr": "Lancement de NOAA-20 (JPSS-1)",
+      "en": "Launch of NOAA-20 (JPSS-1)"
+     },
+     "src": {
+      "t": "NOAA-20",
+      "p": "Wikipedia",
+      "u": "https://en.wikipedia.org/wiki/NOAA-20"
+     }
+    },
+    {
+     "date": "2022-11-10",
+     "label": {
+      "fr": "Lancement de NOAA-21 (JPSS-2)",
+      "en": "Launch of NOAA-21 (JPSS-2)"
+     },
+     "src": {
+      "t": "NOAA-21",
+      "p": "Wikipedia",
+      "u": "https://en.wikipedia.org/wiki/NOAA-21"
+     }
+    },
+    {
+     "date": "2026-11-02",
+     "label": {
+      "fr": "Fin de Suomi NPP",
+      "en": "End of Suomi NPP"
+     },
+     "src": {
+      "t": "Suomi NPP",
+      "p": "Wikipedia",
+      "u": "https://en.wikipedia.org/wiki/Suomi_NPP"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gpm",
+   "route": "gpm",
+   "name": {
+    "fr": "GPM (Global Precipitation Measurement), satellite principal",
+    "en": "GPM (Global Precipitation Measurement), core observatory"
+   },
+   "short": "GPM",
+   "start": "2014-02-27",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "earth"
+   ],
+   "agencies": [
+    "NASA",
+    "JAXA"
+   ],
+   "agency": {
+    "fr": "NASA et JAXA",
+    "en": "NASA and JAXA"
+   },
+   "src": {
+    "t": "Global Precipitation Measurement",
+    "p": "Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Global_Precipitation_Measurement"
+   },
+   "events": []
+  },
+  {
+   "id": "sentinel1",
+   "route": "sentinel1",
+   "name": "Sentinel-1",
+   "short": "Sentinel-1",
+   "start": "2014-04-03",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "earth"
+   ],
+   "agencies": [
+    "ESA"
+   ],
+   "agency": {
+    "fr": "ESA et Union européenne (programme Copernicus) ; satellites Thales Alenia Space, radar Airbus",
+    "en": "ESA and European Union (Copernicus programme); Thales Alenia Space satellites, Airbus radar"
+   },
+   "src": {
+    "t": "Sentinel-1, Facts and figures",
+    "p": "ESA",
+    "u": "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-1/Facts_and_figures"
+   },
+   "events": [
+    {
+     "date": "2016-04-25",
+     "label": {
+      "fr": "Lancement de Sentinel-1B",
+      "en": "Launch of Sentinel-1B"
+     },
+     "src": {
+      "t": "Sentinel-1, Facts and figures",
+      "p": "ESA",
+      "u": "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-1/Facts_and_figures"
+     }
+    },
+    {
+     "date": "2022-08",
+     "label": {
+      "fr": "Fin de Sentinel-1B",
+      "en": "End of Sentinel-1B"
+     },
+     "src": {
+      "t": "Sentinel-1, Facts and figures",
+      "p": "ESA",
+      "u": "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-1/Facts_and_figures"
+     }
+    },
+    {
+     "date": "2024-12-05",
+     "label": {
+      "fr": "Lancement de Sentinel-1C",
+      "en": "Launch of Sentinel-1C"
+     },
+     "src": {
+      "t": "Sentinel-1, Facts and figures",
+      "p": "ESA",
+      "u": "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-1/Facts_and_figures"
+     }
+    },
+    {
+     "date": "2025-11-04",
+     "label": {
+      "fr": "Lancement de Sentinel-1D",
+      "en": "Launch of Sentinel-1D"
+     },
+     "src": {
+      "t": "Sentinel-1, Facts and figures",
+      "p": "ESA",
+      "u": "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-1/Facts_and_figures"
+     }
+    },
+    {
+     "date": "2026-06",
+     "label": {
+      "fr": "Fin de Sentinel-1A",
+      "en": "End of Sentinel-1A"
+     },
+     "src": {
+      "t": "Sentinel-1, Facts and figures",
+      "p": "ESA",
+      "u": "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-1/Facts_and_figures"
+     }
+    }
+   ]
+  },
+  {
+   "id": "oco2",
+   "route": "oco2",
+   "name": "OCO-2 (Orbiting Carbon Observatory 2)",
+   "short": "OCO-2",
+   "start": "2014-07-02",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "earth"
+   ],
+   "agencies": [
+    "NASA"
+   ],
+   "agency": {
+    "fr": "NASA (JPL) ; satellite Orbital Sciences",
+    "en": "NASA (JPL); Orbital Sciences satellite"
+   },
+   "src": {
+    "t": "Orbiting Carbon Observatory 2",
+    "p": "Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Orbiting_Carbon_Observatory_2"
+   },
+   "events": []
+  },
+  {
+   "id": "smap",
+   "route": "smap",
+   "name": "SMAP (Soil Moisture Active Passive)",
+   "short": "SMAP",
+   "start": "2015-01-31",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "earth"
+   ],
+   "agencies": [
+    "NASA"
+   ],
+   "agency": {
+    "fr": "NASA (JPL), avec l'Agence spatiale canadienne",
+    "en": "NASA (JPL), with the Canadian Space Agency"
+   },
+   "src": {
+    "t": "Soil Moisture Active Passive",
+    "p": "Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Soil_Moisture_Active_Passive"
+   },
+   "events": [
+    {
+     "date": "2015-07",
+     "label": {
+      "fr": "Panne du radar",
+      "en": "Radar failure"
+     },
+     "src": {
+      "t": "SMAP (eoPortal)",
+      "p": "ESA eoPortal",
+      "u": "https://www.eoportal.org/satellite-missions/smap"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sentinel2",
+   "route": "sentinel2",
+   "name": "Sentinel-2",
+   "short": "Sentinel-2",
+   "start": "2015-06-23",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "earth"
+   ],
+   "agencies": [
+    "ESA"
+   ],
+   "agency": {
+    "fr": "ESA et Union européenne (programme Copernicus) ; satellites et caméra Airbus",
+    "en": "ESA and European Union (Copernicus programme); Airbus satellites and camera"
+   },
+   "src": {
+    "t": "Sentinel-2, Facts and figures",
+    "p": "ESA",
+    "u": "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-2/Facts_and_figures"
+   },
+   "events": [
+    {
+     "date": "2017-03-07",
+     "label": {
+      "fr": "Lancement de Sentinel-2B",
+      "en": "Launch of Sentinel-2B"
+     },
+     "src": {
+      "t": "Sentinel-2, Facts and figures",
+      "p": "ESA",
+      "u": "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-2/Facts_and_figures"
+     }
+    },
+    {
+     "date": "2024-09-05",
+     "label": {
+      "fr": "Lancement de Sentinel-2C",
+      "en": "Launch of Sentinel-2C"
+     },
+     "src": {
+      "t": "Sentinel-2, Facts and figures",
+      "p": "ESA",
+      "u": "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-2/Facts_and_figures"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sentinel3",
+   "route": "sentinel3",
+   "name": "Sentinel-3",
+   "short": "Sentinel-3",
+   "start": "2016-02-16",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "earth"
+   ],
+   "agencies": [
+    "ESA",
+    "EUMETSAT"
+   ],
+   "agency": {
+    "fr": "ESA et Union européenne (programme Copernicus), exploité avec EUMETSAT ; satellites Thales Alenia Space",
+    "en": "ESA and European Union (Copernicus programme), operated with EUMETSAT; Thales Alenia Space satellites"
+   },
+   "src": {
+    "t": "Sentinel-3, Facts and figures",
+    "p": "ESA",
+    "u": "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-3/Facts_and_figures"
+   },
+   "events": [
+    {
+     "date": "2018-04-25",
+     "label": {
+      "fr": "Lancement de Sentinel-3B",
+      "en": "Launch of Sentinel-3B"
+     },
+     "src": {
+      "t": "Sentinel-3, Facts and figures",
+      "p": "ESA",
+      "u": "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-3/Facts_and_figures"
+     }
+    },
+    {
+     "date": "2026-09-15",
+     "label": {
+      "fr": "Lancement de Sentinel-3C",
+      "en": "Launch of Sentinel-3C"
+     },
+     "src": {
+      "t": "Sentinel-3, Facts and figures",
+      "p": "ESA",
+      "u": "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-3/Facts_and_figures"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sentinel5p",
+   "route": "sentinel5p",
+   "name": "Sentinel-5 Precursor",
+   "short": "Sentinel-5P",
+   "start": "2017-10-13",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "earth"
+   ],
+   "agencies": [
+    "ESA",
+    "DLR"
+   ],
+   "agency": {
+    "fr": "ESA, Netherlands Space Office et Union européenne (Copernicus) ; satellite Airbus ; données traitées par le DLR",
+    "en": "ESA, Netherlands Space Office and European Union (Copernicus); Airbus satellite; data processed by DLR"
+   },
+   "src": {
+    "t": "Sentinel-5P, Facts and figures",
+    "p": "ESA",
+    "u": "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-5P/Facts_and_figures"
+   },
+   "events": []
+  },
+  {
+   "id": "gracefo",
+   "route": "gracefo",
+   "name": "GRACE-FO",
+   "short": "GRACE-FO",
+   "start": "2018-05-22",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "earth"
+   ],
+   "agencies": [
+    "NASA"
+   ],
+   "agency": {
+    "fr": "NASA (JPL) et GFZ (Allemagne) ; satellites Airbus",
+    "en": "NASA (JPL) and GFZ (Germany); Airbus satellites"
+   },
+   "src": {
+    "t": "GRACE-FO (Gravity Recovery and Climate Experiment Follow-On)",
+    "p": "GFZ",
+    "u": "https://www.gfz.de/en/section/global-geomonitoring-and-gravity-field/projects/grace-fo-gravity-recovery-and-climate-experiment-follow-on-mission"
+   },
+   "events": [
+    {
+     "date": "2019-01",
+     "label": {
+      "fr": "Début de la phase scientifique",
+      "en": "Start of the science phase"
+     },
+     "src": {
+      "t": "GRACE-FO (eoPortal)",
+      "p": "ESA eoPortal",
+      "u": "https://www.eoportal.org/satellite-missions/grace-fo"
+     }
+    }
+   ]
+  },
+  {
+   "id": "icesat2",
+   "route": "icesat2",
+   "name": "ICESat-2",
+   "short": "ICESat-2",
+   "start": "2018-09-15",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "earth"
+   ],
+   "agencies": [
+    "NASA"
+   ],
+   "agency": {
+    "fr": "NASA ; plateforme Northrop Grumman",
+    "en": "NASA; Northrop Grumman platform"
+   },
+   "src": {
+    "t": "ICESat-2 (eoPortal)",
+    "p": "ESA eoPortal",
+    "u": "https://www.eoportal.org/satellite-missions/icesat-2"
+   },
+   "events": []
+  },
+  {
+   "id": "sentinel6",
+   "route": "sentinel6",
+   "name": {
+    "fr": "Sentinel-6 Michael Freilich et Sentinel-6B",
+    "en": "Sentinel-6 Michael Freilich and Sentinel-6B"
+   },
+   "short": "Sentinel-6",
+   "start": "2020-11-21",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "earth"
+   ],
+   "agencies": [
+    "NASA",
+    "ESA",
+    "CNES",
+    "NOAA",
+    "EUMETSAT"
+   ],
+   "agency": {
+    "fr": "Union européenne (Copernicus), ESA, EUMETSAT, NASA, NOAA, avec le CNES ; satellites Airbus",
+    "en": "European Union (Copernicus), ESA, EUMETSAT, NASA, NOAA, with CNES; Airbus satellites"
+   },
+   "src": {
+    "t": "Sentinel-6",
+    "p": "ESA",
+    "u": "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-6"
+   },
+   "events": [
+    {
+     "date": "2025-11-17",
+     "label": {
+      "fr": "Lancement de Sentinel-6B",
+      "en": "Launch of Sentinel-6B"
+     },
+     "src": {
+      "t": "Sentinel-6",
+      "p": "ESA",
+      "u": "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-6"
+     }
+    }
+   ]
+  },
+  {
+   "id": "landsat9",
+   "route": "landsat9",
+   "name": "Landsat 9",
+   "short": "Landsat 9",
+   "start": "2021-09-27",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "earth"
+   ],
+   "agencies": [
+    "NASA",
+    "USGS"
+   ],
+   "agency": {
+    "fr": "NASA et USGS ; plateforme Northrop Grumman",
+    "en": "NASA and USGS; Northrop Grumman platform"
+   },
+   "src": {
+    "t": "Landsat 9",
+    "p": "USGS",
+    "u": "https://www.usgs.gov/landsat-missions/landsat-9"
+   },
+   "events": []
+  },
+  {
+   "id": "swot",
+   "route": "swot",
+   "name": "SWOT",
+   "short": "SWOT",
+   "start": "2022-12-16",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "earth"
+   ],
+   "agencies": [
+    "NASA",
+    "CNES"
+   ],
+   "agency": {
+    "fr": "NASA et CNES, avec l'Agence spatiale canadienne et l'Agence spatiale du Royaume-Uni",
+    "en": "NASA and CNES, with the Canadian Space Agency and the UK Space Agency"
+   },
+   "src": {
+    "t": "SWOT (eoPortal)",
+    "p": "ESA eoPortal",
+    "u": "https://www.eoportal.org/satellite-missions/swot"
+   },
+   "events": [
+    {
+     "date": "2023-07-26",
+     "label": {
+      "fr": "Début de la phase scientifique",
+      "en": "Start of the science phase"
+     },
+     "src": {
+      "t": "SWOT",
+      "p": "CNES",
+      "u": "https://cnes.fr/projets/swot"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tempo",
+   "route": "tempo",
+   "name": "TEMPO (Tropospheric Emissions: Monitoring of Pollution)",
+   "short": "TEMPO",
+   "start": "2023-04-07",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "earth"
+   ],
+   "agencies": [
+    "NASA"
+   ],
+   "agency": {
+    "fr": "NASA (centre Langley) et Smithsonian Astrophysical Observatory ; instrument Ball Aerospace, hébergé par le satellite de télécommunications Intelsat 40e (Maxar)",
+    "en": "NASA (Langley center) and Smithsonian Astrophysical Observatory; Ball Aerospace instrument, hosted by the Intelsat 40e communications satellite (Maxar)"
+   },
+   "src": {
+    "t": "Tropospheric Emissions: Monitoring of Pollution",
+    "p": "Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Tropospheric_Emissions:_Monitoring_of_Pollution"
+   },
+   "events": []
+  },
+  {
+   "id": "pace",
+   "route": "pace",
+   "name": "PACE (Plankton, Aerosol, Cloud, ocean Ecosystem)",
+   "short": "PACE",
+   "start": "2024-02-08",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "earth"
+   ],
+   "agencies": [
+    "NASA"
+   ],
+   "agency": {
+    "fr": "NASA (centre Goddard) ; polarimètre SPEXone néerlandais",
+    "en": "NASA (Goddard center); Dutch SPEXone polarimeter"
+   },
+   "src": {
+    "t": "Plankton, Aerosol, Cloud, ocean Ecosystem",
+    "p": "Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Plankton,_Aerosol,_Cloud,_ocean_Ecosystem"
+   },
+   "events": [
+    {
+     "date": "2024-04-11",
+     "label": {
+      "fr": "Premières données publiques",
+      "en": "First public data"
+     },
+     "src": {
+      "fr": {
+       "t": "PACE, site du projet",
+       "p": "NASA Goddard",
+       "u": "https://pace.gsfc.nasa.gov/"
+      },
+      "en": {
+       "t": "PACE, project site",
+       "p": "NASA Goddard",
+       "u": "https://pace.gsfc.nasa.gov/"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "goes",
+   "route": "goes",
+   "name": "GOES-East (GOES-19)",
+   "short": "GOES-East",
+   "start": "2024-06-25",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "earth"
+   ],
+   "agencies": [
+    "NASA",
+    "NOAA"
+   ],
+   "agency": {
+    "fr": "NOAA (exploitation) et NASA (construction, lancement) ; satellite Lockheed Martin, imageur L3Harris",
+    "en": "NOAA (operations) and NASA (building, launch); Lockheed Martin satellite, L3Harris imager"
+   },
+   "src": {
+    "t": "GOES-19",
+    "p": "Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/GOES-19"
+   },
+   "events": [
+    {
+     "date": "2024-07-07",
+     "label": {
+      "fr": "Orbite géostationnaire atteinte, renommé GOES-19",
+      "en": "Geostationary orbit reached, renamed GOES-19"
+     },
+     "src": {
+      "t": "GOES-R series (eoPortal)",
+      "p": "ESA eoPortal",
+      "u": "https://www.eoportal.org/satellite-missions/goes-r"
+     }
+    },
+    {
+     "date": "2025-04-07",
+     "label": {
+      "fr": "Mis en service comme GOES-East",
+      "en": "Entered service as GOES-East"
+     },
+     "src": {
+      "t": "GOES-19",
+      "p": "Wikipedia",
+      "u": "https://en.wikipedia.org/wiki/GOES-19"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nisar",
+   "route": "nisar",
+   "name": "NISAR (NASA-ISRO Synthetic Aperture Radar)",
+   "short": "NISAR",
+   "start": "2025-07-30",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "earth"
+   ],
+   "agencies": [
+    "NASA",
+    "ISRO"
+   ],
+   "agency": {
+    "fr": "NASA (JPL : radar en bande L, réflecteur) et ISRO (radar en bande S, plateforme, lancement)",
+    "en": "NASA (JPL: L-band radar, reflector) and ISRO (S-band radar, platform, launch)"
+   },
+   "src": {
+    "t": "NISAR (satellite)",
+    "p": "Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/NISAR_(satellite)"
+   },
+   "events": []
+  }
+ ]
+}
