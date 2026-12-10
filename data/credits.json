@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09",
+ "generated": "2026-12-10",
  "items": [
   {
    "kind": "aperçu d'archive",
@@ -478,6 +478,24 @@
    "status": "ok"
   },
   {
+   "kind": "aperçu d'archive",
+   "file": "data/timeline.jpg",
+   "title": {
+    "fr": "Observateurs de la Terre",
+    "en": "Earth Observers"
+   },
+   "instrument": null,
+   "source": null,
+   "page": null,
+   "archive": null,
+   "license": "inconnue",
+   "license_url": null,
+   "credit": null,
+   "fetched": null,
+   "transform": "enregistré en JPEG",
+   "status": "à confirmer"
+  },
+  {
    "kind": "orbites",
    "file": "data/tle.json",
    "title": "CelesTrak, éléments GP au format TLE (gp.php?CATNR=…&FORMAT=TLE ; au-delà du n° 99999, FORMAT=JSON remis en TLE avec un numéro Alpha-5)",
@@ -486,7 +504,7 @@
    "license": "Aucune licence écrite : la politique d'usage de CelesTrak (22/05/2026) parle de données « freely available to all users » et ne fixe que des limites d'accès (un téléchargement par mise à jour, toutes les 2 h au plus) ; ce site les respecte (un téléchargement par jour) et cite la source. Éléments dérivés du catalogue de la Space Force américaine",
    "license_url": "https://celestrak.org/usage-policy.php",
    "credit": "CelesTrak (T.S. Kelso)",
-   "fetched": "2026-12-09T17:56Z",
+   "fetched": "2026-12-10T19:45Z",
    "transform": "aucune : propagés par SGP4 dans le navigateur",
    "status": "à confirmer"
   },

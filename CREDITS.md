@@ -4,7 +4,7 @@ Registre de tout ce que le site affiche et qui ne vient pas de lui : images, tra
 Il est **généré** par `tools/data/credits.py` à partir des métadonnées écrites au téléchargement (`data/*.json`) et de `src/data-missions.js` : ne pas le modifier à la main.
 La licence de chaque image est aussi affichée sous l'image, sur le site.
 
-Généré le 2026-12-09. Statuts : **ok** (licence vérifiée sur la page citée), **à confirmer** (aucune licence écrite trouvée : voir la colonne licence), **ok (site non commercial)** (licence limitée à l'usage non commercial, ce qui est le cas de ce site).
+Généré le 2026-12-10. Statuts : **ok** (licence vérifiée sur la page citée), **à confirmer** (aucune licence écrite trouvée : voir la colonne licence), **ok (site non commercial)** (licence limitée à l'usage non commercial, ce qui est le cas de ce site).
 
 ## Règles appliquées, par source
 
@@ -19,7 +19,7 @@ Généré le 2026-12-09. Statuts : **ok** (licence vérifiée sur la page citée
 | Maquettes Space Radar (models.spaceradar.ai) | MIT (licence du dépôt Space Radar), avec la ligne de crédit donnée sur la page de chaque maquette | https://github.com/Sara-Managed-Projects/space-radar/blob/main/LICENSE |
 | Éléments orbitaux CelesTrak | à confirmer : diffusés librement (« freely available to all users »), sans licence écrite ; politique d'usage respectée (un téléchargement par jour) | https://celestrak.org/usage-policy.php |
 
-## Aperçu d'archive (26)
+## Aperçu d'archive (27)
 
 | Fichier | Titre / produit | Crédit | Licence | Statut | Source | Téléchargé le | Transformations |
 |---|---|---|---|---|---|---|---|
@@ -49,6 +49,7 @@ Généré le 2026-12-09. Statuts : **ok** (licence vérifiée sur la page citée
 | `data/smap-radiometer.jpg` | SMAP, humidité du sol (Radiomètre) | NASA ; Imagery from NASA's Global Imagery Browse Services (GIBS), part of NASA's Earth Science Data and Information System (ESDIS) | [CC0 1.0 (données des missions de la NASA, politique d'usage d'Earthdata) ; citer le jeu de données](https://www.earthdata.nasa.gov/engage/open-data-services-software-policies/data-use-guidance) | ok | [fichier](https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=SMAP_L3_Passive_Enhanced_Day_Soil_Moisture&CRS=EPSG%3A4326&STYLES=&BBOX=-90%2C-180%2C90%2C180&WIDTH=1000&HEIGHT=500&FORMAT=image%2Fpng&TIME=2026-11-20) · [page](https://worldview.earthdata.nasa.gov/?l=SMAP_L3_Passive_Enhanced_Day_Soil_Moisture&t=2026-11-22) | 2026-11-25 | superposition des images quotidiennes de GIBS du 2026-11-20 au 2026-11-22 (3 jours), légende officielle de la couche collée sous l'image, enregistré en JPEG |
 | `data/tempo-no2.jpg` | TEMPO, NO₂ troposphérique (un balayage horaire) (TEMPO) | NASA ; Imagery from NASA's Global Imagery Browse Services (GIBS), part of NASA's Earth Science Data and Information System (ESDIS) | [CC0 1.0 (données des missions de la NASA, politique d'usage d'Earthdata) ; citer le jeu de données](https://www.earthdata.nasa.gov/engage/open-data-services-software-policies/data-use-guidance) | ok | [fichier](https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=TEMPO_L3_NO2_Vertical_Column_Troposphere&CRS=EPSG%3A4326&STYLES=&BBOX=14%2C-128%2C58%2C-58&WIDTH=1000&HEIGHT=629&FORMAT=image%2Fpng&TIME=2026-11-24T20%3A25%3A05Z) · [page](https://worldview.earthdata.nasa.gov/?l=TEMPO_L3_NO2_Vertical_Column_Troposphere&t=2026-11-24T20:25:05Z) | 2026-11-25 | légende officielle de la couche collée sous l'image, enregistré en JPEG |
 | `data/terra-modis.jpg` | MODIS Terra, réflectance corrigée, couleurs naturelles (MODIS) | NASA ; Imagery from NASA's Global Imagery Browse Services (GIBS), part of NASA's Earth Science Data and Information System (ESDIS) | [CC0 1.0 (données des missions de la NASA, politique d'usage d'Earthdata) ; citer le jeu de données](https://www.earthdata.nasa.gov/engage/open-data-services-software-policies/data-use-guidance) | ok | [fichier](https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=MODIS_Terra_CorrectedReflectance_TrueColor&CRS=EPSG%3A4326&STYLES=&BBOX=41%2C-5%2C51.5%2C10&WIDTH=1000&HEIGHT=700&FORMAT=image%2Fpng&TIME=2026-11-22) · [page](https://worldview.earthdata.nasa.gov/?l=MODIS_Terra_CorrectedReflectance_TrueColor&t=2026-11-22) | 2026-11-25 | enregistré en JPEG |
+| `data/timeline.jpg` | {'fr': 'Observateurs de la Terre', 'en': 'Earth Observers'} | — | inconnue | à confirmer | fichier | — | enregistré en JPEG |
 
 ## Image Commons (4)
 
@@ -70,7 +71,7 @@ Généré le 2026-12-09. Statuts : **ok** (licence vérifiée sur la page citée
 | Fichier | Titre / produit | Crédit | Licence | Statut | Source | Téléchargé le | Transformations |
 |---|---|---|---|---|---|---|---|
 | `data/cat.json` | Relevé des catalogues (titres, niveaux, licences déclarées, nombres de produits) | NASA CMR, USGS, Element 84, Copernicus | métadonnées publiques des catalogues, citées comme faits | ok | fichier | 2026-11-25 | extraits par tools/data/catalog.py |
-| `data/tle.json` | CelesTrak, éléments GP au format TLE (gp.php?CATNR=…&FORMAT=TLE ; au-delà du n° 99999, FORMAT=JSON remis en TLE avec un numéro Alpha-5) | CelesTrak (T.S. Kelso) | [Aucune licence écrite : la politique d'usage de CelesTrak (22/05/2026) parle de données « freely available to all users » et ne fixe que des limites d'accès (un téléchargement par mise à jour, toutes les 2 h au plus) ; ce site les respecte (un téléchargement par jour) et cite la source. Éléments dérivés du catalogue de la Space Force américaine](https://celestrak.org/usage-policy.php) | à confirmer | [fichier](https://celestrak.org/NORAD/elements/) | 2026-12-09T17:56Z | aucune : propagés par SGP4 dans le navigateur |
+| `data/tle.json` | CelesTrak, éléments GP au format TLE (gp.php?CATNR=…&FORMAT=TLE ; au-delà du n° 99999, FORMAT=JSON remis en TLE avec un numéro Alpha-5) | CelesTrak (T.S. Kelso) | [Aucune licence écrite : la politique d'usage de CelesTrak (22/05/2026) parle de données « freely available to all users » et ne fixe que des limites d'accès (un téléchargement par mise à jour, toutes les 2 h au plus) ; ce site les respecte (un téléchargement par jour) et cite la source. Éléments dérivés du catalogue de la Space Force américaine](https://celestrak.org/usage-policy.php) | à confirmer | [fichier](https://celestrak.org/NORAD/elements/) | 2026-12-10T19:45Z | aucune : propagés par SGP4 dans le navigateur |
 
 ## Maquette 3D (18)
 
